@@ -1,0 +1,1 @@
+# Automatizador-para-instala-o-de-programas-p-s-formata-o.
